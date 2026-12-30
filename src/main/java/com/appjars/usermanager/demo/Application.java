@@ -56,7 +56,7 @@ import jakarta.annotation.PostConstruct;
     offlineResources = {})
 @EnableVaadin({
   "com.appjars.usermanager.demo",
-  "com.appjars.usermanager.vaadin",
+  "com.appjars.usermanager.flow",
 })
 @EnableJpaRepositories(basePackageClasses = UserManagerAutoConfiguration.class)
 @ComponentScan(
